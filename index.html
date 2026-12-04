@@ -4,159 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Auctus Real Estate</title>
-<meta name="description" content="Auctus Real Estate is a commercial real estate firm in Opelika, Alabama focused exclusively on development and acquisitions.">
+<meta name="description" content="Auctus Real Estate is a commercial real estate firm in Opelika, Alabama focused on development, acquisitions and brokerage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Montserrat:wght@300;400;500;700;800&display=swap" rel="stylesheet">
-<style>
-/* VOICE: calm, principled, confident; a developer that lets finished buildings speak
-   IDEA: a site plan / field being worked: rows sown, buildings rising
-   PICTURE: real Auctus aerial of Ecoplastic under construction, full-bleed, deep green wash
-   COLOUR and TYPE: brand greens 212F1E / 404932 / 7B9771 / 99B28F, F1F1F1 and white; Gilda Display titles, Gotham body (Montserrat stand-in on the web)
-   LAYOUT: white header with logo, full-bleed hero, proof strip, services, projects, principles band, availabilities call, dark footer */
-:root{
-  --forest:#212F1E;--olive:#404932;--sage:#7B9771;--mint:#99B28F;--mist:#F1F1F1;--white:#fff;
-  --ink:#212F1E;--muted:#4f5a47;
-  --serif:"Gilda Display",Georgia,"Times New Roman",serif;
-  --sans:Gotham,"Montserrat","Helvetica Neue",Arial,sans-serif;
-  color-scheme:light;
-}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--white);color:var(--ink);font:300 17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4vw,46px)}
-.kicker{font:500 14px/1.4 var(--sans);color:var(--sage);margin:0 0 14px;letter-spacing:.02em}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:2px;font:500 15px/1 var(--sans);text-decoration:none;transition:background .2s,color .2s,border-color .2s}
-.btn-solid{background:var(--olive);color:#fff;border:1px solid var(--olive)}
-.btn-solid:hover{background:var(--forest);border-color:var(--forest)}
-.btn-light{background:#fff;color:var(--forest);border:1px solid #fff}
-.btn-light:hover{background:var(--mist)}
-.btn-ghost{color:#fff;border:1px solid rgba(255,255,255,.55)}
-.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
-a:focus-visible,.btn:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
-
-/* header */
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid #e4e6e1}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:78px}
-.nav .logo img{height:44px;width:auto}
-.nav ul{display:flex;align-items:center;gap:30px;list-style:none;margin:0;padding:0}
-.nav ul a{font:400 15px/1 var(--sans);text-decoration:none;color:var(--olive);padding:10px 0}
-.nav ul a:hover{color:var(--sage)}
-.nav ul a.btn{color:#fff;padding:0 22px;min-height:44px}
-.menu{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--forest)}
-
-/* hero */
-.hero{position:relative;color:#fff;background:var(--forest)}
-.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(33,47,30,.94) 0%,rgba(33,47,30,.82) 38%,rgba(33,47,30,.25) 72%,rgba(33,47,30,.1) 100%)}
-.hero .wrap{position:relative;z-index:2;min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:center;padding-top:72px;padding-bottom:96px}
-.hero h1{font-size:clamp(40px,5.6vw,72px);max-width:12ch}
-.hero h1 span{display:block;color:var(--mint)}
-.hero p{max-width:34em;font-size:clamp(17px,1.5vw,19px);margin:26px 0 36px;color:#e8ede5}
-.cta-row{display:flex;flex-wrap:wrap;gap:14px}
-.caption{text-shadow:0 1px 6px rgba(0,0,0,.6);position:absolute;z-index:2;right:max(5vw,20px);bottom:22px;font:400 13px/1.3 var(--sans);color:rgba(255,255,255,.85)}
-
-/* proof strip */
-.proof{background:var(--mist)}
-.proof .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
-.stat{padding:44px 32px 44px 0;border-right:1px solid #d6dad2}
-.stat+.stat{padding-left:32px}
-.stat:last-child{border-right:0}
-.stat b{display:block;font:400 clamp(40px,4.4vw,56px)/1 var(--serif);color:var(--olive);margin-bottom:10px}
-.stat span{font-size:15px;color:var(--muted);display:block;max-width:26em}
-
-/* services */
-.band{padding:clamp(64px,8vw,112px) 0}
-.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:end;margin-bottom:56px}
-.intro p{margin:0;color:var(--muted)}
-.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #d6dad2}
-.svc{padding:34px 28px 10px 0}
-.svc+.svc{padding-left:28px;border-left:1px solid #d6dad2}
-.svc svg{width:44px;height:44px;margin-bottom:22px}
-.svc h3{font-size:24px;margin-bottom:12px}
-.svc p{margin:0;font-size:16px;color:var(--muted)}
-.more{display:inline-flex;align-items:center;gap:8px;margin-top:44px;font:500 15px/1 var(--sans);color:var(--olive);text-decoration:none;border-bottom:1px solid var(--sage);padding-bottom:6px}
-.more:hover{color:var(--sage)}
-
-/* projects */
-.projects{background:var(--mist)}
-.proj-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;margin-bottom:56px}
-.proj-head img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.proj-head figcaption{font-size:13px;color:var(--muted);margin-top:10px}
-.proj-head p{color:var(--muted);margin:20px 0 0}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#d6dad2;border:2px solid #d6dad2}
-.card{background:#fff;padding:30px 28px 28px;display:flex;flex-direction:column}
-.card .sf{font:400 38px/1 var(--serif);color:var(--olive)}
-.card .sf small{font:500 14px var(--sans);color:var(--sage);margin-left:6px}
-.card h3{font:700 15px/1.35 var(--sans);margin:18px 0 6px;color:var(--forest)}
-.card p{margin:0;font-size:15px;color:var(--muted)}
-.card .meta{margin-top:auto;padding-top:18px;font-size:13px;color:var(--sage);font-weight:500}
-
-/* principles */
-.principles{background:var(--forest);color:#fff;position:relative;overflow:hidden}
-.rows{position:absolute;inset:auto 0 0 0;height:100%;opacity:.16;pointer-events:none}
-.principles .wrap{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:center}
-blockquote{margin:0}
-blockquote p{font:400 clamp(32px,4.2vw,54px)/1.12 var(--serif);margin:0 0 20px;text-wrap:balance}
-blockquote cite{font:400 15px var(--sans);font-style:normal;color:var(--mint)}
-.principles .body p{color:#d9e2d4;margin:0 0 18px}
-.principles .kicker{color:var(--mint)}
-
-/* availabilities call */
-.avail{background:var(--olive);color:#fff}
-.avail .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px;padding-top:56px;padding-bottom:56px}
-.avail h2{font-size:clamp(30px,3.4vw,40px)}
-.avail p{margin:10px 0 0;color:#dfe6da;max-width:36em}
-
-/* footer */
-footer{background:var(--forest);color:#cfd8ca;font-size:15px}
-footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:48px;padding-top:64px;padding-bottom:40px}
-footer img{width:150px;height:auto}
-footer h4{font:500 14px var(--sans);color:#fff;margin:0 0 16px}
-footer ul{list-style:none;margin:0;padding:0}
-footer li{margin:0 0 10px}
-footer a{text-decoration:none}
-footer a:hover{color:#fff}
-.legal{border-top:1px solid rgba(255,255,255,.12)}
-.legal .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:22px;padding-bottom:22px;font-size:13px;color:#9fae98}
-
-@media(max-width:980px){
-  .services{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .svc:nth-child(3){padding-left:0;border-left:0}
-  .svc{border-top:1px solid #d6dad2}
-  .services{border-top:0}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .principles .wrap,.proj-head,.intro{grid-template-columns:minmax(0,1fr)}
-}
-@media(max-width:820px){
-  .nav ul{display:none;position:absolute;top:78px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid #e4e6e1;padding:8px max(5vw,20px) 20px}
-  .nav ul.open{display:flex}
-  .nav ul a{display:block;padding:14px 0;border-bottom:1px solid #eef0ec}
-  .nav ul a.btn{margin-top:14px;justify-content:center;border:0}
-  .menu{display:inline-flex;align-items:center;justify-content:center}
-  .proof .wrap{grid-template-columns:minmax(0,1fr)}
-  .stat,.stat+.stat{padding:28px 0;border-right:0;border-bottom:1px solid #d6dad2}
-  .stat:last-child{border-bottom:0}
-  footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-  footer .brand{grid-column:1/-1}
-}
-@media(max-width:600px){
-  .nav .logo img{height:36px}
-  .hero::before{background:linear-gradient(180deg,rgba(33,47,30,.55) 0%,rgba(33,47,30,.9) 55%,rgba(33,47,30,.96) 100%)}
-  .hero .wrap{min-height:auto;padding-top:120px;padding-bottom:84px}
-  .caption{display:none}
-  .services,.grid{grid-template-columns:minmax(0,1fr)}
-  .svc,.svc+.svc{padding:28px 0 6px;border-left:0}
-  .btn{width:100%;justify-content:center}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="a" viewBox="0 0 545 542">
+    <polygon points="270,0 545,542 393,542 206,132"/>
+    <polygon points="180,117 260,276 97,276" opacity=".6"/>
+    <polygon points="120,292 260,292 135,542 0,542"/>
+  </symbol>
+</svg>
 
 <header>
   <nav class="wrap nav" aria-label="Main">
@@ -177,22 +39,21 @@ footer a:hover{color:#fff}
   <section class="hero">
     <img class="hero-img" src="assets/hero-ecoplastic.jpg" alt="Aerial view of a large industrial facility under construction among fields and pine forest">
     <div class="wrap">
-      <p class="kicker" style="color:var(--mint)">Commercial real estate development and acquisitions</p>
-      <h1>Developing real estate. <span>Abiding by principles.</span></h1>
-      <p>Auctus Real Estate is a commercial real estate firm focused exclusively on development and acquisitions. A principal of the firm leads every project, from inception to occupancy.</p>
-      <div class="cta-row">
-        <a class="btn btn-light" href="contact.html">Start a conversation</a>
-        <a class="btn btn-ghost" href="availabilities.html">View availabilities</a>
-      </div>
+      <p class="kicker" style="color:var(--mint)">Development · Acquisitions · Brokerage</p>
+      <h1>Real estate that fuels growth.</h1>
+      <p class="lead">Auctus Real Estate is a commercial real estate firm based in Opelika, Alabama. We develop, buy and broker industrial and commercial property across the Southeast, and a principal of the firm leads every project from first conversation to occupancy.</p>
     </div>
     <p class="caption">Ecoplastic America, Statesboro, Georgia</p>
   </section>
 
-  <section class="proof" aria-label="At a glance">
+  <section class="define" aria-label="What Auctus means">
+    <svg class="bigA" viewBox="0 0 545 542" aria-hidden="true"><use href="#a"/></svg>
     <div class="wrap">
-      <div class="stat"><b>70+</b><span>years of combined experience across multiple asset classes</span></div>
-      <div class="stat"><b>1.5M+ SF</b><span>of self-developed industrial assets owned by our principals</span></div>
-      <div class="stat"><b>10 months</b><span>to deliver a 200,000 SF build-to-suit for DAS North America, named the 2024 Deal of the Year by the Georgia Economic Developers Association</span></div>
+      <div class="word" lang="la">auc<i>·</i>tus</div>
+      <div class="meta">
+        <p class="sense">growth<span>,</span> increase</p>
+        <p class="gram"><em lang="la">noun, Latin</em> · from <em lang="la">augēre</em></p>
+      </div>
     </div>
   </section>
 
@@ -208,23 +69,27 @@ footer a:hover{color:#fff}
       <div class="services">
         <div class="svc">
           <svg viewBox="0 0 44 44" fill="none" stroke="#7B9771" stroke-width="1.6"><path d="M4 38h36M8 38V18l14-9 14 9v20"/><path d="M17 38V27h10v11"/></svg>
-          <h3>Build-to-suit development</h3>
-          <p>Site selection, land, incentives, design and construction, delivered to lease or own, including leases with a purchase option.</p>
-        </div>
-        <div class="svc">
-          <svg viewBox="0 0 44 44" fill="none" stroke="#7B9771" stroke-width="1.6"><rect x="6" y="14" width="32" height="24"/><path d="M6 22h32M16 14V7h12v7"/></svg>
-          <h3>Acquisitions and dispositions</h3>
-          <p>Buying and selling commercial and industrial assets with disciplined underwriting and a clear path to value.</p>
+          <h3>Development</h3>
+          <p>We find the site, raise the capital, build and own the asset, and lease it to the user.</p>
+          <ul><li>Build-to-suit</li><li>Speculative buildings</li><li>Industrial parks and master development</li></ul>
         </div>
         <div class="svc">
           <svg viewBox="0 0 44 44" fill="none" stroke="#7B9771" stroke-width="1.6"><path d="M6 38h32M10 38V10h24v28"/><path d="M15 16h14M15 22h14M15 28h8"/></svg>
-          <h3>Owner's representation</h3>
-          <p>Construction management that protects the owner's budget and schedule, from procurement through closeout.</p>
+          <h3>Fee development and owner's representation</h3>
+          <p>For owners who want to hold their own building, we manage the project on their behalf and protect their budget and schedule.</p>
+          <ul><li>Site selection and incentives</li><li>Design and construction management</li><li>Procurement through closeout</li></ul>
         </div>
         <div class="svc">
-          <svg viewBox="0 0 44 44" fill="none" stroke="#7B9771" stroke-width="1.6"><path d="M6 38h32"/><path d="M10 32l8-9 6 5 10-13"/><path d="M28 15h6v6"/></svg>
-          <h3>Investment analysis</h3>
-          <p>Feasibility, pro formas and capital structure that make each decision clear before money is committed.</p>
+          <svg viewBox="0 0 44 44" fill="none" stroke="#7B9771" stroke-width="1.6"><rect x="6" y="14" width="32" height="24"/><path d="M6 22h32M16 14V7h12v7"/></svg>
+          <h3>Acquisitions</h3>
+          <p>We buy commercial and industrial assets with disciplined underwriting and a clear plan to add value.</p>
+          <ul><li>Value-add and stabilized assets</li><li>Land for future development</li><li>Dispositions</li></ul>
+        </div>
+        <div class="svc">
+          <svg viewBox="0 0 44 44" fill="none" stroke="#7B9771" stroke-width="1.6"><path d="M8 24l9-9 6 6 9-9"/><path d="M4 30l8 8h10l14-14"/><path d="M28 12h6v6"/></svg>
+          <h3>Brokerage</h3>
+          <p>We lease and sell buildings for owners, and we represent the companies that occupy them.</p>
+          <ul><li>Agency leasing and sales</li><li>Occupant representation: tenant and buyer rep</li></ul>
         </div>
       </div>
       <a class="more" href="expertise.html">Explore our expertise <span aria-hidden="true">→</span></a>
@@ -237,31 +102,32 @@ footer a:hover{color:#fff}
         <div>
           <p class="kicker">Recent work</p>
           <h2>Over 1.8 million square feet delivered and underway</h2>
-          <p>Manufacturing plants, distribution centers and build-to-suit facilities across Alabama and Georgia, many serving the region's automotive suppliers.</p>
         </div>
-        <figure style="margin:0">
-          <img src="assets/adc-auburn.jpg" alt="Aerial view of an industrial park with three warehouse buildings and newly graded pads">
-          <figcaption>ADC, Auburn, Alabama</figcaption>
-        </figure>
+        <p>Manufacturing plants, distribution centers and build-to-suit facilities across Alabama and Georgia, many serving the region's automotive suppliers. Select a project to see more.</p>
       </div>
       <div class="grid" id="projectGrid"></div>
+      <div class="morewrap"><button class="btn btn-solid" id="moreBtn" hidden>Show more projects</button></div>
+      <p class="fine">Projects shown were completed by Auctus Real Estate, its principals and their affiliated companies.</p>
     </div>
   </section>
 
-  <section class="band principles" id="principles">
-    <svg class="rows" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
-      <g fill="none" stroke="#99B28F" stroke-width="1.2" id="furrows"></g>
-    </svg>
+  <section class="band steward" id="stewardship">
+    <svg class="amark" viewBox="0 0 545 542" fill="#99B28F" aria-hidden="true"><use href="#a"/></svg>
     <div class="wrap">
-      <blockquote>
-        <p>“One sows, another waters, but God gives the growth.”</p>
-        <cite>1 Corinthians 3</cite>
-      </blockquote>
       <div class="body">
-        <p class="kicker">Rooted in Biblical principles</p>
-        <p>We approach real estate like farmers: working diligently to create opportunities, yet holding outcomes with open hands, knowing who is ultimately in control.</p>
-        <p>Our foremost principle is stewardship, the management of that which is not your own. We see ourselves as partners. Your success fuels ours, and we take care of what you entrust to us.</p>
+        <p class="kicker">Who we are</p>
+        <h2>Developing real estate. Abiding by principles. Serving others.</h2>
+        <p>Our simple purpose is to serve others. We look beyond ourselves to timeless principles to set our course of action, and the foremost principle is stewardship: the management of that which is not your own.</p>
+        <p>We see ourselves as partners. Your success fuels ours, and we take care of what you entrust to us.</p>
+        <p class="pull">We are stewards of the resources entrusted to us.</p>
       </div>
+      <aside class="why" aria-label="Why Auctus">
+        <h3>Why Auctus</h3>
+        <div><b>Mindset</b><p>We see ourselves as partners. Your success fuels ours, and as stewards we take care of what you entrust to us.</p></div>
+        <div><b>The team</b><p>Intentionally a small shop. We move quickly, our principals lead projects, and our partners are chosen to make decisions easy and the process smooth.</p></div>
+        <div><b>Experience</b><p>Decades of combined experience across multiple asset classes, with industrial real estate as our focus. Our principals own more than 1.5 million square feet of self-developed industrial assets.</p></div>
+        <div><b>Processes</b><p>Efficient systems that simplify the work and make the most of every resource, fitted to each client's needs.</p></div>
+      </aside>
     </div>
   </section>
 
@@ -275,6 +141,23 @@ footer a:hover{color:#fff}
     </div>
   </section>
 </main>
+
+<dialog id="cs" aria-labelledby="csTitle">
+  <div class="cs">
+    <div class="gal">
+      <div class="slides" id="slides" tabindex="0" aria-label="Project photos"></div>
+      <div class="galnav"><button id="prev" aria-label="Previous photo">←</button><span id="count"></span><button id="next" aria-label="Next photo">→</button></div>
+    </div>
+    <div class="csinfo">
+      <h3 id="csTitle"></h3>
+      <p class="place" id="csPlace"></p>
+      <dl id="csFacts"></dl>
+    </div>
+  </div>
+  <div class="cstext" id="csText"></div>
+  <nav class="csnav" aria-label="Other projects"><button id="prevProj"></button><button id="nextProj"></button></nav>
+  <button class="x" id="close" aria-label="Close">×</button>
+</dialog>
 
 <footer>
   <div class="wrap">
@@ -293,7 +176,7 @@ footer a:hover{color:#fff}
     <div>
       <h4>Office</h4>
       <ul>
-        <li>Opelika, Alabama</li>
+        <li>601 S Railroad Ave<br>Opelika, AL 36801</li>
       </ul>
     </div>
   </div>
@@ -307,32 +190,91 @@ footer a:hover{color:#fff}
 
 <script>
 {
+  // Project facts from the Auctus Overview deck (page 5). Photos: add file names to "photos" as they arrive.
+  const P = f => 'assets/projects/' + f + '.jpg';
   const projects = [
-    {sf:"690,000",name:"Ecoplastic Phases 1 and 2",place:"Statesboro, GA",tenant:"Ecoplastic America Corp.",year:"2025 and active"},
-    {sf:"475,000",name:"ORR DC Phases 1 and 2",place:"Opelika, AL",tenant:"Miele, Ecoplastic and spec",year:"2023 and 2024"},
-    {sf:"376,000",name:"ADC Phases 2 and 3",place:"Auburn, AL",tenant:"KRAEM, Aptar and spec",year:"2023 and 2025"},
-    {sf:"200,000",name:"DAS build-to-suit",place:"Metter, GA",tenant:"DAS North America",year:"2024"},
-    {sf:"50,000",name:"CAEC Building 3",place:"Prattville, AL",tenant:"Universal Forest Products",year:"2023"},
-    {sf:"25,000",name:"Frito Lay build-to-suit",place:"Mobile, AL",tenant:"Frito Lay",year:"2025"}
+    {id:"das",name:"DAS Build-to-Suit",size:"200,000",unit:"SF",done:"2024",place:"Metter, GA",label:"Major tenant",who:"DAS North America",badge:"2024 GEDA Deal of the Year",
+     photos:[[P('das-1'),"Completed facility"],[P('das-2'),"Truck court and docks"],[P('das-3'),"Grand opening"],[P('das-4'),"Slab complete, January 2024"],[P('das-5'),"GEDA 2024 Awards Gala, Deal of the Year"]],
+     text:["DAS North America needed a new plant near Savannah open quickly to meet production demand, and it wanted to own the building. Its production deadline, corporate capital plans and the timing of incentives pulled in different directions: owning the plant, keeping costs low and capturing incentives all at once looked out of reach.", "Auctus stepped in as capital and development partner. We developed the facility and leased it to DAS with a purchase option, so DAS could keep its capital for other priorities and still have a path to ownership. We also helped negotiate the incentives, securing a strong package, including industrial revenue bonds, on a short timeline while approvals ran through DAS's international headquarters.", "Construction took 10 months. Measured from the incentive announcement to occupancy, it is the fastest industrial project financed with industrial revenue bonds in Georgia's history, and the Georgia Economic Developers Association named it the 2024 Deal of the Year for small communities."]},
+    {id:"ecoplastic",name:"Ecoplastic Phases 1 and 2",size:"690,000",unit:"SF",done:"2025 and 2026",place:"Statesboro, GA",label:"Major tenant",who:"Ecoplastic America Corp.",
+     photos:[[P('eco-1'),"Phases 1 and 2"],[P('eco-2'),"Main entrance and parking"],[P('eco-3'),"Phase 2"],[P('eco-4'),"Production floor during fit-out"]],text:["Ecoplastic was partway through building its Phase 1 plant in Statesboro when it terminated its original prime contractor. Tensions on the project team were high, and international stakeholders were increasingly concerned the plant would miss its deadlines. Ecoplastic already knew our team as a tenant of an affiliate in Opelika, and asked for help.", "We helped procure a new contractor, got the project back on track and finished the plant ahead of the prior contractor's schedule. Phase 1 is a 400,000 SF manufacturing plant with plastic injection molding equipment, a 70,000 SF paint booth, specialized fire protection, 55-ton and 30-ton cranes and about 20,000 SF of office.", "For Phase 2, a 290,000 SF plant for a different product line, Ecoplastic engaged us from the start. We scoped the building, prepared the design-build RFP and led contractor selection. Three qualified bidders came in tightly grouped, confirming the scope was complete and the pricing was at market. Phase 2 finished on time and on budget, a significant improvement over the first phase."]},
+    {id:"frito-lay",name:"Frito Lay Build-to-Suit",size:"25,000",unit:"SF",done:"2025",place:"Mobile, AL",label:"Major tenant",who:"Frito Lay",
+     photos:[[P('fl-1'),"Truck court and docks"],[P('fl-2'),"Front of building"],[P('fl-3'),"Site and surrounding area"],[P('fl-4'),"Parking and truck court"],[P('fl-5'),"Warehouse interior"]],text:["Frito Lay needed a new facility in Mobile and ran a competitive process among developers. Each had a short window to find sites, get them under control and submit a complete build-to-suit proposal with costs, rental rate and lease terms.", "We had never worked in the Mobile market. Starting from zero, we worked through Frito Lay's specifications, found three off-market sites, put them under contract and submitted a proposal that came in well ahead of the competition on value.", "The building finished on time and under budget, delivering value to Frito Lay, our investors and the community. For a corporate user with a precise program and a short clock, it is the kind of work we do best: reading the specifications closely, working a new market quickly and finding sites others never see."]},
+    {id:"orr",name:"ORR DC Phases 1 and 2",size:"475,000",unit:"SF",done:"2023 and 2024",place:"Opelika, AL",label:"Major tenants",who:"Ecoplastic, Miele, GMB",
+     photos:[[P('orr-1'),"Phases 1 and 2"],[P('orr-2'),"Building 95"],[P('orr-3'),"Warehouse interior"],[P('orr-4'),"Interior and dock doors"]],text:["A former manufacturing site in Opelika had sat dilapidated for years, holding back the surrounding area. We took it on as a brownfield redevelopment, handled demolition and environmental monitoring, and rebuilt it as three modern warehouses.", "The buildings are leased to Ecoplastic, Miele and GMB, a supplier to Hyundai and Kia. What had been an eyesore is now a major improvement for the community."]},
+    {id:"adc",name:"ADC Phases 2 and 3",size:"376,000",unit:"SF",done:"2023 and 2025",place:"Auburn, AL",label:"Major tenants",who:"KRAEM, Aptar, spec",
+     photos:[[P('adc-1'),"Auburn Distribution Center"],[P('adc-2'),"The park and its next pad"],[P('adc-3'),"Building 314"],[P('adc-4'),"Building 305"],[P('adc-5'),"Building 305 truck court"]],text:["Auburn Distribution Center is a master-planned industrial park in Auburn, built out one building at a time as demand arrives.", "Phase 2 buildings were built for specific users, including a lease with a purchase option for KRAEM, which has since exercised it.", "Phase 3 added two speculative buildings: ADC 400, an 84,000 SF multi-tenant warehouse, and ADC 500, a 61,000 SF light manufacturing building with added parking. The project's funding demanded a tight timeline, and each building went from start to finish in under six months."]},
+    {id:"caec",name:"CAEC Building 3",size:"50,000",unit:"SF",done:"2023",place:"Prattville, AL",label:"Major tenant",who:"Universal Forest Products",
+     photos:[[P('caec-1'),"Completed building"],[P('caec-2'),"Building 3 in the park"],[P('caec-3'),"Interior"]],text:["The owner of Interstate Business Park wanted move-in-ready space to attract new employers to the area. Acting as the owner's representative, we managed the development of Building 3 on spec and pre-leased it during construction, so the tenant moved in soon after completion.", "The building can expand to 100,000 SF, and a sister building is planned across the truck court."]},
+    {id:"interstate",name:"Interstate Business Park",size:"80",unit:"acres",done:"Ongoing",place:"Prattville, AL",label:"Service",who:"Master development",
+     photos:[[P('interstate-1'),"The park from above"]],text:["An affiliate of Central Alabama Electric Cooperative owns Interstate Business Park and is developing it to bring new jobs and new power customers to the region, which helps keep rates lower for the cooperative's members. It needed a real estate partner to turn that goal into a working plan.", "We serve as that partner, leading the park's master plan, the development and leasing of buildings, and the sale of lots."]}
   ];
+  const SHOW = 6;
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  document.getElementById('projectGrid').innerHTML = projects.map(p =>
-    `<article class="card"><div class="sf">${esc(p.sf)}<small>SF</small></div><h3>${esc(p.name)}</h3><p>${esc(p.tenant)}</p><div class="meta">${esc(p.place)} · ${esc(p.year)}</div></article>`
-  ).join('');
+  const noPhoto = `<div class="none"><div><svg viewBox="0 0 545 542" fill="currentColor"><use href="#a"/></svg>Photo coming</div></div>`;
 
-  const g = document.getElementById('furrows');
-  let d = '';
-  for (let i = 0; i < 26; i++) {
-    const x = -200 + i * 70;
-    d += `<path d="M${600} -40 L${x} 640"/>`;
+  document.getElementById('projectGrid').innerHTML = projects.map((p,i) => `
+    <button class="card${i >= SHOW ? ' extra' : ''}" data-id="${esc(p.id)}" aria-label="${esc(p.name)}: view project">
+      <div class="ph">${p.photos[0] ? `<img src="${esc(p.photos[0][0])}" alt="" loading="lazy">` : noPhoto}${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ''}<div class="tag">${esc(p.name)}</div></div>
+      <div class="cbody">
+        <div class="sf">${p.unit==='acres'?'±':''}${esc(p.size)}<small>${esc(p.unit)}</small></div>
+        <div class="row"><span>Completion</span><b>${esc(p.done)}</b></div>
+        <div class="row"><span>Location</span><b>${esc(p.place)}</b></div>
+        <div class="row"><span>${esc(p.label)}</span><b>${esc(p.who)}</b></div>
+        <div class="go">View project →</div>
+      </div>
+    </button>`).join('');
+
+  const grid = document.getElementById('projectGrid'), moreBtn = document.getElementById('moreBtn');
+  const extra = projects.length - SHOW;
+  if (extra > 0) { moreBtn.hidden = false; moreBtn.textContent = 'Show more projects'; }
+  moreBtn.addEventListener('click', () => {
+    const open = grid.classList.toggle('all');
+    moreBtn.textContent = open ? 'Show fewer projects' : 'Show more projects';
+    if (!open) grid.scrollIntoView({block:'start'});
+  });
+  const dlg = document.getElementById('cs'), slides = document.getElementById('slides'), count = document.getElementById('count');
+  let total = 1;
+  const at = () => Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
+  const show = i => { i = Math.max(0, Math.min(total - 1, i)); slides.scrollTo({left: i * slides.clientWidth, behavior: 'smooth'}); };
+  const setCount = () => { count.textContent = total > 1 ? `${at() + 1} of ${total}` : (total === 1 && slides.querySelector('img') ? '1 photo' : 'Photos coming'); };
+  function open(id){
+    const p = projects.find(x => x.id === id); if (!p) return;
+    document.getElementById('csTitle').textContent = p.name;
+    document.getElementById('csPlace').textContent = p.place;
+    document.getElementById('csFacts').innerHTML =
+      `<dt>${p.unit==='acres'?'Size':'Building size'}</dt><dd>${p.unit==='acres'?'±':''}${esc(p.size)} ${esc(p.unit)}</dd>
+       <dt>Completion</dt><dd>${esc(p.done)}</dd><dt>${esc(p.label)}</dt><dd>${esc(p.who)}</dd>`;
+    document.getElementById('csText').innerHTML = p.text.map(t => `<p>${esc(t)}</p>`).join('');
+    const idx = projects.indexOf(p), prev = projects[(idx - 1 + projects.length) % projects.length], next = projects[(idx + 1) % projects.length];
+    const pb = document.getElementById('prevProj'), nb = document.getElementById('nextProj');
+    pb.textContent = '← ' + prev.name; pb.dataset.id = prev.id;
+    nb.textContent = next.name + ' →'; nb.dataset.id = next.id;
+    dlg.scrollTop = 0;
+    total = Math.max(1, p.photos.length);
+    slides.innerHTML = p.photos.length ? p.photos.map(([src,cap]) => `<div><img src="${esc(src)}" alt="${esc(p.name)}: ${esc(cap)}" loading="lazy"><span class="cap">${esc(cap)}</span></div>`).join('') : `<div>${noPhoto}</div>`;
+    if (!dlg.open) dlg.showModal();
+    slides.scrollTo({left: 0, behavior: 'instant'});
+    requestAnimationFrame(() => { slides.scrollTo({left: 0, behavior: 'instant'}); setCount(); });
+    setCount();
+    if (location.hash !== '#project-' + id) history.replaceState(null, '', '#project-' + id);
   }
-  g.innerHTML = d;
+  function close(){ if (dlg.open) dlg.close(); }
+  dlg.addEventListener('close', () => { if (location.hash.startsWith('#project-')) history.replaceState(null, '', location.pathname); });
+  document.getElementById('projectGrid').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) open(c.dataset.id); });
+  document.getElementById('close').addEventListener('click', close);
+  document.getElementById('prevProj').addEventListener('click', e => open(e.currentTarget.dataset.id));
+  document.getElementById('nextProj').addEventListener('click', e => open(e.currentTarget.dataset.id));
+  dlg.addEventListener('click', e => { if (e.target === dlg) close(); });
+  document.getElementById('prev').addEventListener('click', () => show(at() - 1));
+  document.getElementById('next').addEventListener('click', () => show(at() + 1));
+  slides.addEventListener('scroll', setCount, {passive:true});
+  dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(at() - 1); if (e.key === 'ArrowRight') show(at() + 1); });
+  const fromHash = () => { const m = location.hash.match(/^#project-([a-z0-9-]+)$/); if (m) open(m[1]); };
+  window.addEventListener('hashchange', fromHash); fromHash();
 
   const btn = document.getElementById('menuBtn'), list = document.getElementById('navList');
-  btn.addEventListener('click', () => {
-    const open = list.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open);
-  });
+  btn.addEventListener('click', () => { const o = list.classList.toggle('open'); btn.setAttribute('aria-expanded', o); });
   document.getElementById('yr').textContent = new Date().getFullYear();
 }
 </script>
