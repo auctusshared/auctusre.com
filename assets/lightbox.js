@@ -1,6 +1,6 @@
 /* Full-screen photo viewer: click any gallery photo to enlarge it. */
 {
-  const css = `.lb{position:fixed;inset:0;z-index:100;background:rgba(12,18,11,.96);display:none;flex-direction:column}
+  const css = `.lb{position:fixed;inset:0;z-index:100;background:#0c120b;display:none;flex-direction:column}
 .lb.on{display:flex}
 .lb-track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .lb-track::-webkit-scrollbar{display:none}
