@@ -42,7 +42,6 @@
     <div class="wrap">
       <p class="kicker">Contact</p>
       <h1>Let's talk about your project</h1>
-      <p class="lead">Whether you need a building developed, a project managed, or space to lease or buy, send us a note. A principal reads every message.</p>
     </div>
   </section>
   <section class="band">
@@ -51,11 +50,10 @@
         <p class="kicker">Office</p>
         <h2>Opelika, Alabama</h2>
         <p style="margin-top:18px;color:var(--muted)">601 S Railroad Ave<br>Opelika, AL 36801</p>
-        <p style="color:var(--muted)">We work across Alabama, Georgia and the Southeast.</p>
       </div>
       <div><form class="form" data-w3f novalidate>
       <h3>Send us a message</h3>
-      <p class="sub">Tell us a little about what you are looking for.</p>
+      
       <input type="hidden" name="subject" value="Website contact">
       <input type="hidden" name="from_name" value="auctusre.com">
       
@@ -115,7 +113,7 @@
       try {
         const r = await fetch('https://api.web3forms.com/submit', {method:'POST', headers:{'Content-Type':'application/json',Accept:'application/json'}, body: JSON.stringify(data)});
         const j = await r.json();
-        msg.textContent = j.success ? 'Thank you. A principal will be in touch shortly.' : 'Something went wrong. Please try again.';
+        msg.textContent = j.success ? 'Thank you. We will be in touch shortly.' : 'Something went wrong. Please try again.';
         if (j.success) f.reset();
       } catch (err) { msg.textContent = 'Something went wrong. Please try again.'; }
       btn.disabled = false;

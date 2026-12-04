@@ -68,7 +68,7 @@
         <div class="brokers"><div class="broker"><img src="../../assets/jake-whaley.jpg" alt=""><div><b>Jake Whaley, CCIM</b><span>Partner</span></div></div><div class="broker"><img src="../../assets/howard-porter.jpg" alt=""><div><b>Howard Porter, MAI, CCIM</b><span>Partner</span></div></div></div>
         <form class="form" data-w3f novalidate>
       <h3>Request more information</h3>
-      <p class="sub">Tell us what you need. A principal will get back to you.</p>
+      
       <input type="hidden" name="subject" value="Listing inquiry: ADC 400">
       <input type="hidden" name="from_name" value="auctusre.com">
       <input type="hidden" name="listing" value="ADC 400">
@@ -126,6 +126,7 @@
   </div>
 </footer>
 
+<script src="../../assets/lightbox.js"></script>
 <script>{const b=document.getElementById('menuBtn'),l=document.getElementById('navList');b.addEventListener('click',()=>{b.setAttribute('aria-expanded',l.classList.toggle('open'))});document.getElementById('yr').textContent=new Date().getFullYear()}</script>
 <script>{
   const KEY = "cdb9f45e-90c0-4b15-8e30-1522e05c4d3f";
@@ -140,7 +141,7 @@
       try {
         const r = await fetch('https://api.web3forms.com/submit', {method:'POST', headers:{'Content-Type':'application/json',Accept:'application/json'}, body: JSON.stringify(data)});
         const j = await r.json();
-        msg.textContent = j.success ? 'Thank you. A principal will be in touch shortly.' : 'Something went wrong. Please try again.';
+        msg.textContent = j.success ? 'Thank you. We will be in touch shortly.' : 'Something went wrong. Please try again.';
         if (j.success) f.reset();
       } catch (err) { msg.textContent = 'Something went wrong. Please try again.'; }
       btn.disabled = false;

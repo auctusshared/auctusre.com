@@ -96,7 +96,7 @@
       try {
         const r = await fetch('https://api.web3forms.com/submit', {method:'POST', headers:{'Content-Type':'application/json',Accept:'application/json'}, body: JSON.stringify(data)});
         const j = await r.json();
-        msg.textContent = j.success ? 'Thank you. A principal will be in touch shortly.' : 'Something went wrong. Please try again.';
+        msg.textContent = j.success ? 'Thank you. We will be in touch shortly.' : 'Something went wrong. Please try again.';
         if (j.success) f.reset();
       } catch (err) { msg.textContent = 'Something went wrong. Please try again.'; }
       btn.disabled = false;
