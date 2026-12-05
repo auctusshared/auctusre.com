@@ -315,3 +315,6 @@ footer a:hover{color:#fff}
 @media(max-width:1080px){.lgrid{grid-template-columns:minmax(0,1fr)}.side{position:static}.listcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){.ltabs{top:80px}}
 @media(max-width:600px){.hl,.docs,.listcards{grid-template-columns:minmax(0,1fr)}.lhead .price{text-align:left}.spec th{width:40%}}
+.cred{font-weight:400;font-size:.62em;letter-spacing:.06em;margin-left:1px}
+.person h3 .cred{color:#e8ede5}
+.broker b .cred{font-size:.8em;color:var(--muted)}
